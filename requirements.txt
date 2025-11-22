@@ -1,0 +1,6 @@
+streamlit
+python-docx
+google-generativeai
+pandas
+numpy
+python-dotenv

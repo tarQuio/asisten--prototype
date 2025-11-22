@@ -1,0 +1,4 @@
+Pedoman Penulisan Skripsi UIN Alauddin Makassar (Placeholder)
+1. Margin: Atas 4cm, Kiri 4cm, Bawah 3cm, Kanan 3cm.
+2. Font: Times New Roman, 12pt.
+3. Spasi: 1.5 atau 2.0 (tergantung bab).
